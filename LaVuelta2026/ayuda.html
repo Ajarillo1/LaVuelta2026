@@ -1,0 +1,105 @@
+<!DOCTYPE HTML>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026: Ayuda</title>
+    <meta name="author" content="Alejandro Jarillo Pineda" />
+    <meta name="description" content="Documento ayuda.html del proyecto LaVuelta2026" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/favicon.ico" type="image/x-icon" />
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página principal de La Vuelta 2026">Inicio</a>
+            <a href="ciclista.html" title="Información sobre los ciclistas participantes">Ciclista</a>
+            <a href="equipo.html" title="Detalles de los equipos de La Vuelta">Equipo</a>
+            <a href="etapa.html" title="Recorrido y perfil de la etapa">Etapa</a>
+            <a href="meteorologia.html" title="Previsión meteorológica de la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificación general y por puntos">Clasificaciones</a>
+            <a href="juegos.html" title="Juegos interactivos sobre La Vuelta">Juegos</a>
+            <a href="ayuda.html" aria-current="page" title="Ayuda y accesibilidad del sitio web">Ayuda</a>
+        </nav>
+    </header>
+<!-- Herramientas -->
+    <div>
+        <search>
+            <label for="busqueda">
+                <img src="multimedia/buscador.png" alt="Icono de búsqueda" width="16" height="16" />
+            </label>
+            <input type="search" id="busqueda" name="busqueda" placeholder="Buscar en el sitio..." />
+            <button type="button">Buscar</button>
+        </search>
+        <a href="php/admin.php" title="Acceso a la zona de administración">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+            Admin
+        </a>
+    </div>
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li>>></li>
+            <li>Ayuda</li>
+        </ol>
+    </nav>
+
+    <main>
+        <h2>Ayuda</h2>
+
+        <section>
+            <h3>Inicio</h3>
+            <p>Página principal del proyecto LaVuelta2026. Este apartado actúa como punto de entrada al sitio web, donde próximamente se mostrará un resumen visual y las noticias más destacadas del evento.</p>
+        </section>
+
+        <section>
+            <h3>Ciclista</h3>
+            <p>En esta sección puedes consultar la información detallada de tu ciclista asignado. Se incluyen sus datos personales básicos, historial de equipos, resultados destacados de la temporada actual presentados mediante una tabla accesible y una zona multimedia interactiva con vídeos y audios, todo ello optimizado visualmente para cualquier dispositivo móvil o de escritorio.</p>
+        </section>
+
+        <section>
+            <h3>Equipo</h3>
+            <p>Apartado donde se presenta la información general del equipo (nombre, código UCI, país, director, categoría y enlace oficial generado dinámicamente mediante JavaScript) junto con la alineación completa de corredores presentada mediante tarjetas individuales organizadas en cuadrícula.</p>
+        </section>
+
+        <section>
+            <h3>Etapa</h3>
+            <p>Sección técnica que contendrá los datos detallados extraídos del documento XML oficial de la etapa. Incluirá la longitud del recorrido, los hitos clave, los perfiles de desnivel y la información sobre las ciudades de salida y llegada.</p>
+        </section>
+
+        <section>
+            <h3>Meteorología</h3>
+            <p>Espacio reservado para consultar la previsión climatológica de la etapa, junto con la información detallada de la ciudad de salida (gentilicio, población y coordenadas geográficas) generada dinámicamente mediante JavaScript.</p>
+        </section>
+
+        <section>
+            <h3>Clasificaciones</h3>
+            <p>En esta área se reflejarán los resultados deportivos de la etapa, mostrando las clasificaciones generales y los ganadores de los principales maillots (líder, montaña, puntos y regularidad).</p>
+        </section>
+
+        <section>
+            <h3>Juegos</h3>
+            <p>¿Cuánto sabes sobre La Vuelta? Esta sección contiene un formulario interactivo maquetado de forma flexible para poner a prueba tus conocimientos sobre la etapa a través de preguntas numéricas, fechas, menús desplegables y opciones múltiples.</p>
+        </section>
+
+        <section>
+            <h3>Ayuda</h3>
+            <p>El propósito de este documento es ofrecerte asistencia y guiarte en el uso de la aplicación web LaVuelta2026. Aquí encontrarás la descripción actualizada de cada apartado del sitio para que puedas navegar sin problemas, resolver tus dudas frecuentes y acceder a toda la información del evento de forma rápida y sencilla.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Alejandro Jarillo Pineda</p>
+        <p><a href="mailto:UO302394@uniovi.es">UO302394@uniovi.es</a></p>
+    </footer>
+</body>
+
+</html>

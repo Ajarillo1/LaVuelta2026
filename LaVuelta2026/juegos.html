@@ -1,0 +1,135 @@
+<!DOCTYPE HTML>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026: Juegos</title>
+    <meta name="author" content="Alejandro Jarillo Pineda" />
+    <meta name="description" content="Documento juegos.html del proyecto LaVuelta2026" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/favicon.ico" type="image/x-icon" />
+
+    <!-- Carga del script del formulario de forma diferida -->
+    <script src="js/formulario.js" defer></script>
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página principal de La Vuelta 2026">Inicio</a>
+            <a href="ciclista.html" title="Información sobre los ciclistas participantes">Ciclista</a>
+            <a href="equipo.html" title="Detalles de los equipos de La Vuelta">Equipo</a>
+            <a href="etapa.html" title="Recorrido y perfil de la etapa">Etapa</a>
+            <a href="meteorologia.html" title="Previsión meteorológica de la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificación general y por puntos">Clasificaciones</a>
+            <a href="juegos.html" aria-current="page" title="Juegos interactivos sobre La Vuelta">Juegos</a>
+            <a href="ayuda.html" title="Ayuda y accesibilidad del sitio web">Ayuda</a>
+        </nav>
+    </header>
+<!-- Herramientas -->
+    <div>
+        <search>
+            <label for="busqueda">
+                <img src="multimedia/buscador.png" alt="Icono de búsqueda" width="16" height="16" />
+            </label>
+            <input type="search" id="busqueda" name="busqueda" placeholder="Buscar en el sitio..." />
+            <button type="button">Buscar</button>
+        </search>
+        <a href="php/admin.php" title="Acceso a la zona de administración">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+            Admin
+        </a>
+    </div>
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li>>></li>
+            <li>Juegos</li>
+        </ol>
+    </nav>
+
+    <main>
+        <h2>Juegos</h2>
+
+        <section>
+            <h3>Cuestionario sobre la Etapa 16</h3>
+            <p>Demuestra tus conocimientos sobre la etapa completando el siguiente formulario.</p>
+
+            <form action="#" method="post">
+                
+                <!-- Nombre del usuario (Guardado en this.usuario) -->
+                <fieldset>
+                    <label for="p0-usuario">Nombre de usuario:</label>
+                    <input type="text" id="p0-usuario" name="usuario" required />
+                </fieldset>
+
+                <!-- Pregunta 1: Número -->
+                <fieldset>
+                    <label for="p1-kilometros">1. ¿Cuántos kilómetros tiene la etapa 16?</label>
+                    <input type="number" id="p1-kilometros" name="kilometros" min="1" max="300" required />
+                </fieldset>
+
+                <!-- Pregunta 2: Opción única (Radio) -->
+                <fieldset>
+                    <legend>2. ¿Cuál es el equipo del ciclista Ramses Debruyne?</legend>
+                    <div>
+                        <label><input type="radio" name="equipo" value="movistar" required /> Movistar Team</label>
+                        <label><input type="radio" name="equipo" value="alpecin" /> Alpecin-Deceuninck</label>
+                        <label><input type="radio" name="equipo" value="jumbo" /> Visma-Lease a Bike</label>
+                    </div>
+                </fieldset>
+
+                <!-- Pregunta 3: Desplegable (Select) -->
+                <fieldset>
+                    <label for="p3-provincia">3. ¿En qué provincia se disputa la etapa?</label>
+                    <select id="p3-provincia" name="provincia" required>
+                        <option value="">--Selecciona una opción--</option>
+                        <option value="huelva">Huelva</option>
+                        <option value="sevilla">Sevilla</option>
+                        <option value="cadiz">Cádiz</option>
+                    </select>
+                </fieldset>
+
+                <!-- Pregunta 4: Opción múltiple (Checkbox) -->
+                <fieldset>
+                    <legend>4. Selecciona las localidades por las que pasa el recorrido:</legend>
+                    <div>
+                        <label><input type="checkbox" name="paso" value="cortegana" /> Cortegana</label>
+                        <label><input type="checkbox" name="paso" value="rabida" /> La Rábida</label>
+                        <label><input type="checkbox" name="paso" value="aracena" /> Aracena</label>
+                    </div>
+                </fieldset>
+
+                <!-- Pregunta 5: Valoración/Dureza (Guardado en this.dureza) -->
+                <fieldset>
+                    <label for="p5-dificultad">5. Valora la dureza estimada de la etapa (1-10):</label>
+                    <input type="range" id="p5-dificultad" name="dificultad" min="1" max="10" value="5" />
+                </fieldset>
+
+                <!-- Pregunta 6: Descripción/Comentario (Guardado en this.descripcion) -->
+                <fieldset>
+                    <label for="p6-comentario">6. Escribe una breve descripción o valoración sobre la etapa:</label>
+                    <textarea id="p6-comentario" name="comentario" rows="4" cols="50"></textarea>
+                </fieldset>
+
+                <!-- Botón de envío -->
+                <input type="submit" value="Enviar respuestas" />
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Alejandro Jarillo Pineda</p>
+        <p><a href="mailto:UO302394@uniovi.es">UO302394@uniovi.es</a></p>
+    </footer>
+</body>
+
+</html>
