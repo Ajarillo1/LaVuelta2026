@@ -1,0 +1,141 @@
+<!DOCTYPE HTML>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026: Ciclista</title>
+    <meta name="author" content="Alejandro Jarillo Pineda" />
+    <meta name="description" content="Documento ciclista.html del proyecto LaVuelta2026" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/favicon.ico" type="image/x-icon" />
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página principal de La Vuelta 2026">Inicio</a>
+            <a href="ciclista.html" aria-current="page" title="Información sobre los ciclistas participantes">Ciclista</a>
+            <a href="equipo.html" title="Detalles de los equipos de La Vuelta">Equipo</a>
+            <a href="etapa.html" title="Recorrido y perfil de la etapa">Etapa</a>
+            <a href="meteorologia.html" title="Previsión meteorológica de la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificación general y por puntos">Clasificaciones</a>
+            <a href="juegos.html" title="Juegos interactivos sobre La Vuelta">Juegos</a>
+            <a href="ayuda.html" title="Ayuda y accesibilidad del sitio web">Ayuda</a>
+        </nav>
+    </header>
+<!-- Herramientas -->
+    <div>
+        <search>
+            <label for="busqueda">
+                <img src="multimedia/buscador.png" alt="Icono de búsqueda" width="16" height="16" />
+            </label>
+            <input type="search" id="busqueda" name="busqueda" placeholder="Buscar en el sitio..." />
+            <button type="button">Buscar</button>
+        </search>
+        <a href="php/admin.php" title="Acceso a la zona de administración">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+            Admin
+        </a>
+    </div>
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li>>></li>
+            <li>Ciclista</li>
+        </ol>
+    </nav>
+
+    <main>
+        <h2>Ramses Debruyne</h2>
+
+        <section>
+            <h3>Datos personales</h3>
+            <picture>
+                <source media="(max-width: 768px)" srcset="multimedia/ramses-debruyne-movil.png" />
+                <source media="(max-width: 1024px)" srcset="multimedia/ramses-debruyne-tablet.png" />
+                <img src="multimedia/ramses-debruyne.png" alt="Fotografía del ciclista belga Ramses Debruyne" title="Ramses Debruyne" />
+            </picture>
+            <ul>
+                <li>Ramses Debruyne</li>
+                <li>31 de agosto de 2002</li>
+                <li>Bélgica</li>
+                <li>Alpecin-Deceuninck</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Datos equipos</h3>
+            <ol>
+                <li>Lotto Dstny Development Team (2021 - 2023)</li>
+                <li>Alpecin-Deceuninck (2024 - Actualidad)</li>
+            </ol>
+        </section>
+
+        <!-- Tabla accesible en su posición correcta -->
+        <section>
+            <h3>Temporada 2025</h3>
+            <table>
+                <caption>Resultados deportivos de Ramses Debruyne en la temporada 2025</caption>
+                <thead>
+                    <tr>
+                        <th id="th-concepto" scope="col">Concepto</th>
+                        <th id="th-resultado" scope="col">Resultado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th id="r-carreras" scope="row" headers="th-concepto">Carreras participadas</th>
+                        <td headers="th-resultado r-carreras">14</td>
+                    </tr>
+                    <tr>
+                        <th id="r-victorias" scope="row" headers="th-concepto">Victorias de etapa</th>
+                        <td headers="r-victorias th-resultado">2</td>
+                    </tr>
+                    <tr>
+                        <th id="r-podios" scope="row" headers="th-concepto">Podios conseguidos</th>
+                        <td headers="r-podios th-resultado">5</td>
+                    </tr>
+                    <tr>
+                        <th id="r-maillots" scope="row" headers="th-concepto">Maillots de jóvenes</th>
+                        <td headers="r-maillots th-resultado">1</td>
+                    </tr>
+                    <tr>
+                        <th id="r-generales" scope="row" headers="th-concepto">Victorias generales</th>
+                        <td headers="r-generales th-resultado">0</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h3>Multimedia</h3>
+            <p>Equipo <a href="https://www.lavuelta.es/es/equipo/ADC/alpecin-deceuninck" title="Página oficial del equipo Alpecin-Deceuninck en La Vuelta">Alpecin-Deceuninck</a> en la Vuelta Ciclista a España 2026.</p>
+
+            <video controls poster="multimedia/poster-alpecin.png">
+                <source src="multimedia/alpecin.webm" type="video/webm" />
+                <source src="multimedia/alpecin.mp4" type="video/mp4" />
+                <p>Tu navegador no soporta la reproducción de este vídeo.</p>
+            </video>
+
+            <audio controls>
+                <source src="multimedia/audio-alpecin.mp3" type="audio/mpeg" />
+                <source src="multimedia/audio-alpecin.wav" type="audio/wav" />
+                <p>Tu navegador no soporta la reproducción de este audio.</p>
+            </audio>
+        </section>
+    </main>
+
+    <footer>
+        <p>Alejandro Jarillo Pineda</p>
+        <p><a href="mailto:UO302394@uniovi.es">UO302394@uniovi.es</a></p>
+    </footer>
+</body>
+
+</html>

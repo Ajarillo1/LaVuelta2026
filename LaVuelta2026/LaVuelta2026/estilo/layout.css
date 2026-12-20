@@ -1,0 +1,343 @@
+/* ***************************************/
+/*            LaVuelta2026               */
+/*        Maquetacion y Layout           */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Alejandro Jarillo*/
+/*  Correo electronico (uniovi): UO302394*/
+/*  Grupo de laboratorio: L-05           */
+/* ***************************************/
+
+/* ===================================================
+   POSICIONAMIENTO GLOBAL (GRID LAYOUT)
+   =================================================== */
+
+/* Especificidad: 001 */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto auto auto 1fr auto;
+    grid-template-areas:
+        "cabecera"
+        "herramientas"
+        "migas"
+        "contenido"
+        "pie";
+}
+
+/* ===================================================
+   CABECERA, MENU Y PIE (FLEXBOX)
+   =================================================== */
+
+/* Especificidad: 001 */
+header {
+    grid-area: cabecera;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5em 1.5em;
+}
+
+/* Especificidad: 002 */
+header nav {
+    display: flex;
+    gap: 1.2em;
+}
+
+/* Boton movil oculto por defecto (> 768px) */
+/* Especificidad: 002 */
+header > button {
+    display: none;
+}
+
+/* Especificidad: 001 */
+footer {
+    grid-area: pie;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1em;
+}
+
+/* ===================================================
+   HERRAMIENTAS (BUSCADOR Y ADMIN)
+   =================================================== */
+
+/* Especificidad: 002 */
+div:has(search) {
+    grid-area: herramientas;
+    display: flex;
+    align-items: center;
+    justify-self: end;
+    gap: 1em;
+    margin: 0.5em 1.5em 0.5em 0;
+}
+
+/* Especificidad: 001 */
+search {
+    padding: 0.3em 0.6em;
+    border: 1px solid var(--color-principal);
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+    background-color: var(--color-blanco);
+}
+
+/* Especificidad: 003 */
+search label img {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+/* ===================================================
+   MIGAS DE PAN Y CONTENIDO PRINCIPAL
+   =================================================== */
+
+/* Especificidad: 011 */
+nav[aria-label="migas"] {
+    grid-area: migas;
+    padding: 0.5em 2em;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Especificidad: 012 */
+nav[aria-label="migas"] ol {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 0.5em;
+    padding: 0;
+    margin: 0;
+}
+
+/* Especificidad: 001 */
+main {
+    grid-area: contenido;
+    padding: 1.5em 2em;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* ===================================================
+   DATOS PERSONALES Y MULTIMEDIA (CICLISTA.HTML)
+   =================================================== */
+
+/* Especificidad: 002 */
+section:has(picture) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2em;
+}
+
+/* Especificidad: 003 */
+section:has(picture) > h3 {
+    flex-basis: 100%;
+    order: 1;
+}
+
+/* Especificidad: 003 */
+section:has(picture) > picture {
+    order: 2;
+    max-width: 250px;
+}
+
+/* Especificidad: 003 */
+section:has(picture) > ul {
+    order: 3;
+    list-style: none;
+    padding-left: 0;
+}
+
+/* Especificidad: 002 */
+section:has(video, audio) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1em;
+}
+
+/* Especificidad: 003 */
+section:has(video, audio) > audio {
+    width: 100%;
+    max-width: 35em;
+    min-height: 3.4em;
+    flex-shrink: 0;
+}
+
+/* ===================================================
+   ALINEACION DE CORREDORES (EQUIPO.HTML)
+   =================================================== */
+
+/* Especificidad: 002 */
+section:has(article) {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 1em;
+}
+
+/* Especificidad: 003 */
+section:has(article) > h3 {
+    grid-column: 1 / -1;
+}
+
+/* ===================================================
+   MAQUETACION DEL FORMULARIO (JUEGOS.HTML)
+   =================================================== */
+
+/* Especificidad: 002 */
+main form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 600px;
+    gap: 1.5em;
+}
+
+/* Especificidad: 003 */
+main form > fieldset {
+    display: flex;
+    flex-direction: column;
+    border: none;
+    padding: 0;
+    margin: 0;
+    gap: 0.5em;
+}
+
+/* Especificidad: 004 */
+main form > fieldset > div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3em;
+}
+
+/* Especificidad: 013 */
+main form > input[type="submit"] {
+    align-self: center;
+    width: fit-content;
+    padding: 0.5em 1.5em;
+}
+
+/* ===================================================
+   MAPA DINÁMICO (LEAFLET - ETAPA.HTML)
+   =================================================== */
+
+/* Especificidad: 002 */
+main > div {
+    width: 100%;
+    height: 450px;
+    margin: 1em 0;
+}
+
+/* ===================================================
+   VISTA MEDIA / TABLETA (<= 1024px)
+   =================================================== */
+@media (max-width: 1024px) {
+
+    /* Ocultar las migas de pan en tableta y móvil */
+    /* Especificidad: 011 */
+    nav[aria-label="migas"] {
+        display: none;
+    }
+
+    /* Especificidad: 001 (header) y 002 (div:has(search)) */
+    header,
+    div:has(search) {
+        flex-direction: column;
+    }
+
+    /* Especificidad: 002 */
+    header nav {
+        display: flex;
+        width: 100%;
+        justify-content: space-around;
+        flex-wrap: wrap;
+    }
+
+    /* Cuadrícula de 2 columnas x 4 filas */
+    /* Especificidad: 002 */
+    section:has(article) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ===================================================
+   VISTA MÓVIL (<= 768px)
+   =================================================== */
+@media (max-width: 768px) {
+
+    /* Especificidad: 001 (header) y 002 (div:has(search)) */
+    header,
+    div:has(search) {
+        flex-direction: column;
+    }
+
+    /* Mostrar botón hamburguesa únicamente en móvil (<= 768px) */
+    /* Especificidad: 002 */
+    header > button {
+        display: block;
+        margin-bottom: 0.5em;
+        font-size: 1.5em;
+        background: transparent;
+        color: var(--color-blanco);
+        border: 1px solid var(--color-blanco);
+        padding: 0.2em 0.5em;
+        cursor: pointer;
+    }
+
+    /* Ocultar el menú por defecto en móvil */
+    /* Especificidad: 002 */
+    header nav {
+        display: none;
+    }
+
+    /* Mostrar el menú desplegado al pulsar el botón */
+    /* Especificidad: 012 */
+    header nav.abierto {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.8em;
+        width: 100%;
+        padding: 0.5em 0;
+    }
+
+    /* Cuadrícula de 1 columna x 8 filas en equipo.html */
+    /* Especificidad: 002 */
+    section:has(article) {
+        grid-template-columns: 1fr;
+    }
+
+    /* Adaptabilidad del carrusel de imágenes en móviles */
+    /* Especificidad: 003 */
+    article h2 + img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Adaptabilidad del mapa dinámico en dispositivos móviles */
+    /* Especificidad: 002 */
+    main > div {
+        width: 100%;
+        height: 320px;
+    }
+
+/* Especificidad: 003 */
+main section pre {
+    max-width: 100%;
+    overflow-x: auto;
+    box-sizing: border-box;
+}
+}

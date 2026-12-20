@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<etapa xmlns="http://www.uniovi.es"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.uniovi.es etapa.xsd">
+
+    <datosEtapa>
+        <nombre>Cortegana a La Rábida. Palos de la Frontera</nombre>
+        <numero>16</numero>
+        <longitudEtapa unidad="km">181.1</longitudEtapa>
+        <fecha>2026-09-08</fecha>
+        <tiempoGanador>PT3H56M33S</tiempoGanador>
+        <velocidadMedia unidad="kmh">45.94</velocidadMedia>
+        <desnivel unidad="m">2256</desnivel>
+        <salidaEtapa>Cortegana</salidaEtapa>
+        <llegadaEtapa>La Rábida. Palos de la Frontera</llegadaEtapa>
+        <tipo categoria="ondulada">Ondulada</tipo>
+    </datosEtapa>
+
+    <referencias>
+        <referencia id="ref1" titulo="La Vuelta a España - Etapa 16" url="https://www.lavuelta.es/es/etapa-16">
+            Información oficial sobre el recorrido, kilómetros, horarios y localidades de la etapa.
+        </referencia>
+        <referencia id="ref2" titulo="La Vuelta a España - Cortegana" url="https://www.lavuelta.es/es/patrimonio/etapa-16/ciudad/cortegana">
+            Información turística y patrimonial de Cortegana.
+        </referencia>
+        <referencia id="ref3" titulo="La Vuelta a España - Patrimonio de la etapa 16" url="https://www.lavuelta.es/es/patrimonio/etapa-16">
+            Información sobre las localidades y patrimonio de la etapa.
+        </referencia>
+    </referencias>
+
+    <galeriaFotografias>
+        <fotografia id="foto1" descripcion="Castillo de Cortegana en la salida de la etapa 16">
+            multimedia/castillo.png
+        </fotografia>
+        <fotografia id="foto2" descripcion="Fotografía de un pelotón durante la etapa 16">
+            multimedia/peloton.png
+        </fotografia>
+        <fotografia id="foto3" descripcion="Llegada a meta de la etapa 16 en La Rábida">
+            multimedia/meta.png
+        </fotografia>
+    </galeriaFotografias>
+
+    <galeriaVideos>
+        <video id="video1" descripcion="Resumen en vídeo de la etapa 16">
+            multimedia/videoetapa.mp4
+        </video>
+    </galeriaVideos>
+
+    <galeriaSonidos>
+        <sonido id="sonido1" descripcion="Podcast resumen de la etapa 16">
+            multimedia/podcastEtapa.mp3
+        </sonido>
+    </galeriaSonidos>
+
+    <puntosSalidaMeta>
+        <salida>
+            <longitudGeografica unidad="grados">-6.802658</longitudGeografica>
+            <latitudGeografica unidad="grados">37.888042</latitudGeografica>
+            <altitud unidad="m">688</altitud>
+        </salida>
+        <meta>
+            <longitudGeografica unidad="grados">-6.929897</longitudGeografica>
+            <latitudGeografica unidad="grados">37.211136</latitudGeografica>
+            <altitud unidad="m">5</altitud>
+        </meta>
+    </puntosSalidaMeta>
+
+    <hitos>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 01</nombre>
+            <longitudGeografica unidad="grados">-6.769347</longitudGeografica>
+            <latitudGeografica unidad="grados">37.875276</latitudGeografica>
+            <altitud unidad="m">650</altitud>
+            <distancia unidad="km">5</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 02</nombre>
+            <longitudGeografica unidad="grados">-6.734925</longitudGeografica>
+            <latitudGeografica unidad="grados">37.884070</latitudGeografica>
+            <altitud unidad="m">680</altitud>
+            <distancia unidad="km">10</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 03</nombre>
+            <longitudGeografica unidad="grados">-6.700503</longitudGeografica>
+            <latitudGeografica unidad="grados">37.892864</latitudGeografica>
+            <altitud unidad="m">700</altitud>
+            <distancia unidad="km">15</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 04</nombre>
+            <longitudGeografica unidad="grados">-6.622979</longitudGeografica>
+            <latitudGeografica unidad="grados">37.901084</latitudGeografica>
+            <altitud unidad="m">720</altitud>
+            <distancia unidad="km">25</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 05</nombre>
+            <longitudGeografica unidad="grados">-6.563366</longitudGeografica>
+            <latitudGeografica unidad="grados">37.871704</latitudGeografica>
+            <altitud unidad="m">650</altitud>
+            <distancia unidad="km">35</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 06</nombre>
+            <longitudGeografica unidad="grados">-6.569939</longitudGeografica>
+            <latitudGeografica unidad="grados">37.812549</latitudGeografica>
+            <altitud unidad="m">600</altitud>
+            <distancia unidad="km">45</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 07</nombre>
+            <longitudGeografica unidad="grados">-6.580529</longitudGeografica>
+            <latitudGeografica unidad="grados">37.749971</latitudGeografica>
+            <altitud unidad="m">450</altitud>
+            <distancia unidad="km">55</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 08</nombre>
+            <longitudGeografica unidad="grados">-6.592548</longitudGeografica>
+            <latitudGeografica unidad="grados">37.712952</latitudGeografica>
+            <altitud unidad="m">420</altitud>
+            <distancia unidad="km">60</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 09</nombre>
+            <longitudGeografica unidad="grados">-6.600523</longitudGeografica>
+            <latitudGeografica unidad="grados">37.675532</latitudGeografica>
+            <altitud unidad="m">400</altitud>
+            <distancia unidad="km">65</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 10</nombre>
+            <longitudGeografica unidad="grados">-6.601899</longitudGeografica>
+            <latitudGeografica unidad="grados">37.637459</latitudGeografica>
+            <altitud unidad="m">350</altitud>
+            <distancia unidad="km">70</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 11</nombre>
+            <longitudGeografica unidad="grados">-6.603133</longitudGeografica>
+            <latitudGeografica unidad="grados">37.598733</latitudGeografica>
+            <altitud unidad="m">300</altitud>
+            <distancia unidad="km">75</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 12</nombre>
+            <longitudGeografica unidad="grados">-6.597593</longitudGeografica>
+            <latitudGeografica unidad="grados">37.526017</latitudGeografica>
+            <altitud unidad="m">250</altitud>
+            <distancia unidad="km">85</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 13</nombre>
+            <longitudGeografica unidad="grados">-6.579288</longitudGeografica>
+            <latitudGeografica unidad="grados">37.471780</latitudGeografica>
+            <altitud unidad="m">220</altitud>
+            <distancia unidad="km">95</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 14</nombre>
+            <longitudGeografica unidad="grados">-6.560983</longitudGeografica>
+            <latitudGeografica unidad="grados">37.417542</latitudGeografica>
+            <altitud unidad="m">180</altitud>
+            <distancia unidad="km">105</distancia>
+        </puntoAnonimo>
+
+        <sprint tipo="intermedio">
+            <nombre>Villarrasa</nombre>
+            <longitudGeografica unidad="grados">-6.606000</longitudGeografica>
+            <latitudGeografica unidad="grados">37.388000</latitudGeografica>
+            <altitud unidad="m">70</altitud>
+            <distancia unidad="km">114.5</distancia>
+        </sprint>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 15</nombre>
+            <longitudGeografica unidad="grados">-6.647500</longitudGeografica>
+            <latitudGeografica unidad="grados">37.361500</latitudGeografica>
+            <altitud unidad="m">70</altitud>
+            <distancia unidad="km">120</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 16</nombre>
+            <longitudGeografica unidad="grados">-6.665500</longitudGeografica>
+            <latitudGeografica unidad="grados">37.349500</latitudGeografica>
+            <altitud unidad="m">70</altitud>
+            <distancia unidad="km">121.6</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 17</nombre>
+            <longitudGeografica unidad="grados">-6.680000</longitudGeografica>
+            <latitudGeografica unidad="grados">37.335000</latitudGeografica>
+            <altitud unidad="m">70</altitud>
+            <distancia unidad="km">124.5</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 18</nombre>
+            <longitudGeografica unidad="grados">-6.704000</longitudGeografica>
+            <latitudGeografica unidad="grados">37.320000</latitudGeografica>
+            <altitud unidad="m">75</altitud>
+            <distancia unidad="km">128.8</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 19</nombre>
+            <longitudGeografica unidad="grados">-6.735000</longitudGeografica>
+            <latitudGeografica unidad="grados">37.306000</latitudGeografica>
+            <altitud unidad="m">80</altitud>
+            <distancia unidad="km">134.8</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 20</nombre>
+            <longitudGeografica unidad="grados">-6.728700</longitudGeografica>
+            <latitudGeografica unidad="grados">37.304200</latitudGeografica>
+            <altitud unidad="m">82</altitud>
+            <distancia unidad="km">136</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 21</nombre>
+            <longitudGeografica unidad="grados">-6.747000</longitudGeografica>
+            <latitudGeografica unidad="grados">37.299500</latitudGeografica>
+            <altitud unidad="m">75</altitud>
+            <distancia unidad="km">137.7</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 22</nombre>
+            <longitudGeografica unidad="grados">-6.805000</longitudGeografica>
+            <latitudGeografica unidad="grados">37.285000</latitudGeografica>
+            <altitud unidad="m">60</altitud>
+            <distancia unidad="km">144.7</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 23</nombre>
+            <longitudGeografica unidad="grados">-6.838500</longitudGeografica>
+            <latitudGeografica unidad="grados">37.275600</latitudGeografica>
+            <altitud unidad="m">49</altitud>
+            <distancia unidad="km">147.2</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 24</nombre>
+            <longitudGeografica unidad="grados">-6.865000</longitudGeografica>
+            <latitudGeografica unidad="grados">37.260000</latitudGeografica>
+            <altitud unidad="m">35</altitud>
+            <distancia unidad="km">150</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 25</nombre>
+            <longitudGeografica unidad="grados">-6.894000</longitudGeografica>
+            <latitudGeografica unidad="grados">37.228000</latitudGeografica>
+            <altitud unidad="m">20</altitud>
+            <distancia unidad="km">155.4</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 26</nombre>
+            <longitudGeografica unidad="grados">-6.874000</longitudGeografica>
+            <latitudGeografica unidad="grados">37.195000</latitudGeografica>
+            <altitud unidad="m">20</altitud>
+            <distancia unidad="km">158.3</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 27</nombre>
+            <longitudGeografica unidad="grados">-6.858000</longitudGeografica>
+            <latitudGeografica unidad="grados">37.168000</latitudGeografica>
+            <altitud unidad="m">15</altitud>
+            <distancia unidad="km">162.1</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 28</nombre>
+            <longitudGeografica unidad="grados">-6.906630</longitudGeografica>
+            <latitudGeografica unidad="grados">37.177290</latitudGeografica>
+            <altitud unidad="m">10</altitud>
+            <distancia unidad="km">169.2</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 29</nombre>
+            <longitudGeografica unidad="grados">-6.922000</longitudGeografica>
+            <latitudGeografica unidad="grados">37.188500</latitudGeografica>
+            <altitud unidad="m">8</altitud>
+            <distancia unidad="km">174.5</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 30</nombre>
+            <longitudGeografica unidad="grados">-6.936700</longitudGeografica>
+            <latitudGeografica unidad="grados">37.204600</latitudGeografica>
+            <altitud unidad="m">5</altitud>
+            <distancia unidad="km">180</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 31</nombre>
+            <longitudGeografica unidad="grados">-6.932000</longitudGeografica>
+            <latitudGeografica unidad="grados">37.207000</latitudGeografica>
+            <altitud unidad="m">8</altitud>
+            <distancia unidad="km">180.6</distancia>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Punto anónimo 32</nombre>
+            <longitudGeografica unidad="grados">-6.929897</longitudGeografica>
+            <latitudGeografica unidad="grados">37.211136</latitudGeografica>
+            <altitud unidad="m">5</altitud>
+            <distancia unidad="km">181.1</distancia>
+        </puntoAnonimo>
+
+    </hitos>
+
+    <clasificacionEtapa>
+        <puesto>
+            <corredor>Matthew Brennan</corredor>
+            <equipo>Team Visma | Lease a Bike</equipo>
+            <tiempo>PT3H56M33S</tiempo>
+            <diferencia unidad="segundos">0</diferencia>
+        </puesto>
+
+        <puesto>
+            <corredor>Bryan Coquard</corredor>
+            <equipo>Cofidis</equipo>
+            <tiempo>PT3H56M33S</tiempo>
+            <diferencia unidad="segundos">0</diferencia>
+        </puesto>
+
+        <puesto>
+            <corredor>Vito Braet</corredor>
+            <equipo>Lotto Intermarché</equipo>
+            <tiempo>PT3H56M33S</tiempo>
+            <diferencia unidad="segundos">0</diferencia>
+        </puesto>
+    </clasificacionEtapa>
+
+    <clasificacionGeneral>
+        <puestoGeneral>
+            <corredor>Enric Mas</corredor>
+            <equipo>Movistar Team</equipo>
+            <tiempoTotal>PT56H2M29S</tiempoTotal>
+            <diferenciaGeneral unidad="segundos">0</diferenciaGeneral>
+        </puestoGeneral>
+
+        <puestoGeneral>
+            <corredor>Felix Gall</corredor>
+            <equipo>Decathlon CMA CGM Team</equipo>
+            <tiempoTotal>PT56H4M35S</tiempoTotal>
+            <diferenciaGeneral unidad="segundos">126</diferenciaGeneral>
+        </puestoGeneral>
+
+        <puestoGeneral>
+            <corredor>Primož Roglič</corredor>
+            <equipo>Red Bull - BORA - hansgrohe</equipo>
+            <tiempoTotal>PT56H4M39S</tiempoTotal>
+            <diferenciaGeneral unidad="segundos">130</diferenciaGeneral>
+        </puestoGeneral>
+    </clasificacionGeneral>
+
+    <clasificacionEquipos>
+        <equipoClasificado>
+            <nombreEquipo>Decathlon CMA CGM Team</nombreEquipo>
+            <tiempoEquipo>PT168H</tiempoEquipo>
+            <diferenciaEquipo unidad="segundos">0</diferenciaEquipo>
+        </equipoClasificado>
+
+        <equipoClasificado>
+            <nombreEquipo>XDS Astana Team</nombreEquipo>
+            <tiempoEquipo>PT168H57M32S</tiempoEquipo>
+            <diferenciaEquipo unidad="segundos">3452</diferenciaEquipo>
+        </equipoClasificado>
+
+        <equipoClasificado>
+            <nombreEquipo>Bahrain Victorious</nombreEquipo>
+            <tiempoEquipo>PT169H11M15S</tiempoEquipo>
+            <diferenciaEquipo unidad="segundos">4275</diferenciaEquipo>
+        </equipoClasificado>
+    </clasificacionEquipos>
+
+</etapa>

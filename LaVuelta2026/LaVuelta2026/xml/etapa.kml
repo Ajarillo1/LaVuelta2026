@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Etapa 16 - La Vuelta a España 2026</name>
+<Style id="rojo">
+<IconStyle>
+<color>ff0000ff</color>
+<scale>1.2</scale>
+<Icon>
+<href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+</Icon>
+</IconStyle>
+</Style>
+<Style id="verde">
+<IconStyle>
+<color>ff00ff00</color>
+<scale>1.2</scale>
+<Icon>
+<href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href>
+</Icon>
+</IconStyle>
+</Style>
+<Style id="azul">
+<IconStyle>
+<color>ffff0000</color>
+<scale>1.2</scale>
+<Icon>
+<href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+</Icon>
+</IconStyle>
+</Style>
+<Style id="amarillo">
+<IconStyle>
+<color>ff00ffff</color>
+<scale>1.0</scale>
+<Icon>
+<href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href>
+</Icon>
+</IconStyle>
+</Style>
+<Placemark>
+<name>Salida</name>
+<description>Salida de la etapa</description>
+<styleUrl>#rojo</styleUrl>
+<Point>
+<coordinates>-6.802658,37.888042,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 01</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.769347,37.875276,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 02</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.734925,37.88407,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 03</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.700503,37.892864,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 04</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.622979,37.901084,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 05</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.563366,37.871704,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 06</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.569939,37.812549,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 07</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.580529,37.749971,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 08</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.592548,37.712952,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 09</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.600523,37.675532,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 10</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.601899,37.637459,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 11</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.603133,37.598733,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 12</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.597593,37.526017,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 13</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.579288,37.47178,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 14</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.560983,37.417542,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Villarrasa</name>
+<description>Sprint intermedio</description>
+<styleUrl>#azul</styleUrl>
+<Point>
+<coordinates>-6.606,37.388,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 15</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.6475,37.3615,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 16</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.6655,37.3495,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 17</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.68,37.335,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 18</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.704,37.32,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 19</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.735,37.306,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 20</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.7287,37.3042,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 21</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.747,37.2995,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 22</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.805,37.285,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 23</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.8385,37.2756,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 24</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.865,37.26,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 25</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.894,37.228,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 26</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.874,37.195,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 27</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.858,37.168,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 28</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.90663,37.17729,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 29</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.922,37.1885,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 30</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.9367,37.2046,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 31</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.932,37.207,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto anónimo 32</name>
+<description>Punto anónimo</description>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>-6.929897,37.211136,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Meta</name>
+<description>Meta de la etapa</description>
+<styleUrl>#rojo</styleUrl>
+<Point>
+<coordinates>-6.929897,37.211136,0</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Recorrido de la etapa</name>
+<Style>
+<LineStyle>
+<color>ff000000</color>
+<width>4</width>
+</LineStyle>
+</Style>
+<LineString>
+<tessellate>1</tessellate>
+<coordinates>
+-6.802658,37.888042,0
+-6.769347,37.875276,0
+-6.734925,37.88407,0
+-6.700503,37.892864,0
+-6.622979,37.901084,0
+-6.563366,37.871704,0
+-6.569939,37.812549,0
+-6.580529,37.749971,0
+-6.592548,37.712952,0
+-6.600523,37.675532,0
+-6.601899,37.637459,0
+-6.603133,37.598733,0
+-6.597593,37.526017,0
+-6.579288,37.47178,0
+-6.560983,37.417542,0
+-6.606,37.388,0
+-6.6475,37.3615,0
+-6.6655,37.3495,0
+-6.68,37.335,0
+-6.704,37.32,0
+-6.735,37.306,0
+-6.7287,37.3042,0
+-6.747,37.2995,0
+-6.805,37.285,0
+-6.8385,37.2756,0
+-6.865,37.26,0
+-6.894,37.228,0
+-6.874,37.195,0
+-6.858,37.168,0
+-6.90663,37.17729,0
+-6.922,37.1885,0
+-6.9367,37.2046,0
+-6.932,37.207,0
+-6.929897,37.211136,0
+-6.929897,37.211136,0
+</coordinates>
+</LineString>
+</Placemark>
+</Document>
+</kml>

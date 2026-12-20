@@ -1,0 +1,293 @@
+<!-- ELEMENTO RAÍZ -->
+
+<!ELEMENT etapa (
+    datosEtapa,
+    referencias,
+    galeriaFotografias,
+    galeriaVideos,
+    galeriaSonidos,
+    puntosSalidaMeta,
+    hitos,
+    clasificacionEtapa,
+    clasificacionGeneral,
+    clasificacionEquipos
+)>
+
+
+<!-- DATOS DE LA ETAPA -->
+
+<!ELEMENT datosEtapa (
+    nombre,
+    numero,
+    longitudEtapa,
+    fecha,
+    tiempoGanador,
+    velocidadMedia,
+    desnivel,
+    salidaEtapa,
+    llegadaEtapa,
+    tipo
+)>
+
+<!ELEMENT nombre (#PCDATA)>
+
+<!ELEMENT numero (#PCDATA)>
+
+<!ELEMENT longitudEtapa (#PCDATA)>
+<!ATTLIST longitudEtapa
+    unidad CDATA #REQUIRED
+>
+
+<!ELEMENT fecha (#PCDATA)>
+
+<!ELEMENT tiempoGanador (#PCDATA)>
+
+<!ELEMENT velocidadMedia (#PCDATA)>
+<!ATTLIST velocidadMedia
+    unidad CDATA #REQUIRED
+>
+
+<!ELEMENT desnivel (#PCDATA)>
+<!ATTLIST desnivel
+    unidad CDATA #REQUIRED
+>
+
+<!ELEMENT salidaEtapa (#PCDATA)>
+
+<!ELEMENT llegadaEtapa (#PCDATA)>
+
+<!ELEMENT tipo (#PCDATA)>
+<!ATTLIST tipo
+    categoria CDATA #REQUIRED
+>
+
+
+<!-- REFERENCIAS -->
+
+<!ELEMENT referencias (
+    referencia,
+    referencia,
+    referencia,
+    referencia*
+)>
+
+<!ELEMENT referencia (#PCDATA)>
+<!ATTLIST referencia
+    id CDATA #REQUIRED
+    titulo CDATA #IMPLIED
+    url CDATA #IMPLIED
+>
+
+
+<!-- GALERÍA DE FOTOGRAFÍAS -->
+
+<!ELEMENT galeriaFotografias (
+    fotografia,
+    fotografia?,
+    fotografia?,
+    fotografia?,
+    fotografia?
+)>
+
+<!ELEMENT fotografia (#PCDATA)>
+<!ATTLIST fotografia
+    id CDATA #REQUIRED
+    descripcion CDATA #IMPLIED
+>
+
+
+<!-- GALERÍA DE VÍDEOS -->
+
+<!ELEMENT galeriaVideos (
+    video,
+    video?,
+    video?
+)>
+
+<!ELEMENT video (#PCDATA)>
+<!ATTLIST video
+    id CDATA #REQUIRED
+    descripcion CDATA #IMPLIED
+>
+
+
+<!-- GALERÍA DE SONIDOS -->
+
+<!ELEMENT galeriaSonidos (
+    sonido,
+    sonido?,
+    sonido?
+)>
+
+<!ELEMENT sonido (#PCDATA)>
+<!ATTLIST sonido
+    id CDATA #REQUIRED
+    descripcion CDATA #IMPLIED
+>
+
+
+<!-- COORDENADAS DE SALIDA Y META -->
+
+<!ELEMENT puntosSalidaMeta (
+    salida,
+    meta
+)>
+
+<!ELEMENT salida (
+    longitudGeografica,
+    latitudGeografica,
+    altitud
+)>
+
+<!ELEMENT meta (
+    longitudGeografica,
+    latitudGeografica,
+    altitud
+)>
+
+<!ELEMENT longitudGeografica (#PCDATA)>
+<!ATTLIST longitudGeografica
+    unidad CDATA #REQUIRED
+>
+
+<!ELEMENT latitudGeografica (#PCDATA)>
+<!ATTLIST latitudGeografica
+    unidad CDATA #REQUIRED
+>
+
+<!ELEMENT altitud (#PCDATA)>
+<!ATTLIST altitud
+    unidad CDATA #REQUIRED
+>
+
+
+<!-- HITOS -->
+
+<!ELEMENT hitos (
+    puertoMontana*,
+    sprint*,
+    puntoAnonimo*
+)>
+
+
+<!-- PUERTOS DE MONTAÑA -->
+
+<!ELEMENT puertoMontana (
+    nombre,
+    categoria,
+    longitudGeografica,
+    latitudGeografica,
+    altitud,
+    distancia
+)>
+
+<!ELEMENT categoria (#PCDATA)>
+<!ATTLIST categoria
+    tipo CDATA #REQUIRED
+>
+
+<!ELEMENT distancia (#PCDATA)>
+<!ATTLIST distancia
+    unidad CDATA #REQUIRED
+>
+
+
+<!-- SPRINT -->
+
+<!ELEMENT sprint (
+    nombre,
+    longitudGeografica,
+    latitudGeografica,
+    altitud,
+    distancia
+)>
+
+<!ATTLIST sprint
+    tipo CDATA #REQUIRED
+>
+
+
+<!-- PUNTOS ANÓNIMOS -->
+
+<!ELEMENT puntoAnonimo (
+    nombre?,
+    longitudGeografica,
+    latitudGeografica,
+    altitud,
+    distancia
+)>
+
+
+<!-- CLASIFICACIÓN DE LA ETAPA -->
+
+<!ELEMENT clasificacionEtapa (
+    puesto,
+    puesto,
+    puesto
+)>
+
+<!ELEMENT puesto (
+    corredor,
+    equipo,
+    tiempo,
+    diferencia
+)>
+
+<!ELEMENT corredor (#PCDATA)>
+
+<!ELEMENT equipo (#PCDATA)>
+
+<!ELEMENT tiempo (#PCDATA)>
+
+<!ELEMENT diferencia (#PCDATA)>
+<!ATTLIST diferencia
+    unidad CDATA #REQUIRED
+>
+
+
+<!-- CLASIFICACIÓN GENERAL -->
+
+<!ELEMENT clasificacionGeneral (
+    puestoGeneral,
+    puestoGeneral,
+    puestoGeneral
+)>
+
+<!ELEMENT puestoGeneral (
+    corredor,
+    equipo,
+    tiempoTotal,
+    diferenciaGeneral
+)>
+
+<!ELEMENT tiempoTotal (#PCDATA)>
+
+<!ELEMENT diferenciaGeneral (#PCDATA)>
+<!ATTLIST diferenciaGeneral
+    unidad CDATA #REQUIRED
+>
+
+
+<!-- CLASIFICACIÓN POR EQUIPOS -->
+
+<!ELEMENT clasificacionEquipos (
+    equipoClasificado,
+    equipoClasificado,
+    equipoClasificado
+)>
+
+<!ELEMENT equipoClasificado (
+    nombreEquipo,
+    tiempoEquipo,
+    diferenciaEquipo
+)>
+
+<!ELEMENT nombreEquipo (#PCDATA)>
+
+<!ELEMENT tiempoEquipo (#PCDATA)>
+
+<!ELEMENT diferenciaEquipo (#PCDATA)>
+<!ATTLIST diferenciaEquipo
+    unidad CDATA #REQUIRED
+>
+
